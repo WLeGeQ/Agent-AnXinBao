@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="安心保 Agent 开发课程笔记 — Linux / Docker / LangChain / RAG / LangGraph" />
+  <title>安心保 Agent 开发笔记</title>
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css" />
+  <style>
+    :root {
+      --theme-color: #0f766e;
+      --sidebar-width: 280px;
+    }
+    body {
+      font-family: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    }
+    .sidebar {
+      background: linear-gradient(180deg, #f0fdfa 0%, #ffffff 40%);
+      border-right: 1px solid #ccfbf1;
+    }
+    .sidebar > h1 a {
+      font-weight: 700;
+      color: #0f766e;
+      letter-spacing: 0.02em;
+    }
+    .sidebar-nav > ul > li > a {
+      font-weight: 600;
+      color: #134e4a;
+    }
+    .sidebar-nav ul ul a {
+      font-weight: 400;
+      color: #3f3f46;
+    }
+    .app-name-link img {
+      max-width: 36px;
+      vertical-align: middle;
+      margin-right: 8px;
+    }
+    .markdown-section {
+      max-width: 880px;
+    }
+    .markdown-section h1 {
+      border-bottom: 2px solid #99f6e4;
+      padding-bottom: 0.35em;
+    }
+    .markdown-section blockquote {
+      border-left-color: #14b8a6;
+      background: #f0fdfa;
+      color: #134e4a;
+    }
+    .cover-main {
+      color: #134e4a !important;
+    }
+    .cover-main > p:last-child a {
+      border-radius: 8px !important;
+      border-color: #0f766e !important;
+    }
+    .cover-main > p:last-child a:first-child {
+      background: #0f766e !important;
+      color: #fff !important;
+    }
+    section.cover {
+      background: linear-gradient(160deg, #ecfeff 0%, #f0fdfa 45%, #fff7ed 100%) !important;
+    }
+    section.cover .cover-main > h1 {
+      font-size: 2.4rem;
+      font-weight: 800;
+      color: #0f766e;
+    }
+  </style>
+</head>
+<body>
+  <div id="app">加载中…</div>
+  <script>
+    window.$docsify = {
+      name: "安心保 Agent 笔记",
+      repo: "https://github.com/WLeGeQ/Agent-AnXinBao",
+      loadSidebar: true,
+      subMaxLevel: 3,
+      auto2top: true,
+      coverpage: true,
+      onlyCover: false,
+      homepage: "notes/00-课程介绍.md",
+      search: {
+        placeholder: "搜索笔记",
+        noData: "没有找到结果",
+        paths: "auto",
+        depth: 3
+      },
+      pagination: {
+        previousText: "上一篇",
+        nextText: "下一篇",
+        crossChapter: true,
+        crossChapterText: true
+      },
+      copyCode: {
+        buttonText: "复制",
+        errorText: "失败",
+        successText: "已复制"
+      }
+    };
+  </script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/plugins/zoom-image.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify-pagination/dist/docsify-pagination.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify-copy-code/dist/docsify-copy-code.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/prismjs@1/components/prism-python.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/prismjs@1/components/prism-bash.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/prismjs@1/components/prism-json.min.js"></script>
+</body>
+</html>
